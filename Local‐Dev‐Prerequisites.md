@@ -1,11 +1,16 @@
-Required
+# Local Development Prerequisites
 
-Git
-Python 3.10+
-AWS CLI
-Snowflake account (trial ok)
+## Required
+- Git
+- Python 3.10+
+- AWS CLI
+- Snowflake account (trial is sufficient)
 
-Optional
+## Optional
+- VS Code
+- Docker
 
-Docker
-VS Code
+## Accounts Needed
+- GitHub
+- AWS
+- Snowflake
