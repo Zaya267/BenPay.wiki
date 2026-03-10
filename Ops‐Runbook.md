@@ -1,20 +1,25 @@
 # Ops Runbook
 
-## Daily Checks
-- Inbound files processed
-- EFT generated
-- Reply received
+## Daily Operational Checks
+- XML files received
+- EFT files generated
+- Reply files received
 - No unhandled FAILED transactions
+
+---
 
 ## Common Scenarios
 
 | Scenario | Action |
-|-------|--------|
-| Duplicate XML | Ignored automatically |
+|--------|--------|
+| Duplicate XML | Automatically ignored |
 | Duplicate transaction | Blocked |
-| Warning reply | No action |
-| Failed reply | Correct data and resend |
+| Warning reply | No action required |
+| Failed transaction | Correct data and resubmit XML |
+
+---
 
 ## Reprocessing
-Re-submit corrected XML.
-System is idempotent.
+- Correct source data
+- Re-upload XML
+- System safely deduplicates
